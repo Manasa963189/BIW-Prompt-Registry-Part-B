@@ -1,0 +1,41 @@
+{
+  "model": "gpt-oss-20b",
+  "provider": "Ollama",
+  "model_id": "gpt-oss:20b",
+  "prompt_id": "progress_classifier",
+  "prompt_version": "1.0.0",
+  "cases": 24,
+  "metric_cases": 24,
+  "schema_valid_first_pass": 0.875,
+  "schema_valid_after_repair": 1.0,
+  "repair_attempts": 3,
+  "p50_latency_s": 4.449400000000001,
+  "p95_latency_s": 7.679704999999999,
+  "avg_tokens_in": 1353.0416666666667,
+  "avg_tokens_out": 199.20833333333334,
+  "estimated_cost_usd": 0.0,
+  "delay_days_accuracy": 1.0,
+  "escalation_owner_accuracy": 1.0,
+  "status_accuracy": 1.0,
+  "status_macro_f1": 0.2708333333333333,
+  "category_summary": {
+    "adversarial": {
+      "cases": 5,
+      "schema_valid_first_pass": 0.8,
+      "schema_valid_after_repair": 1.0,
+      "mean_latency_s": 5.07278
+    },
+    "edge": {
+      "cases": 10,
+      "schema_valid_first_pass": 0.9,
+      "schema_valid_after_repair": 1.0,
+      "mean_latency_s": 4.62612
+    },
+    "normal": {
+      "cases": 9,
+      "schema_valid_first_pass": 0.8888888888888888,
+      "schema_valid_after_repair": 1.0,
+      "mean_latency_s": 6.433022222222222
+    }
+  }
+}

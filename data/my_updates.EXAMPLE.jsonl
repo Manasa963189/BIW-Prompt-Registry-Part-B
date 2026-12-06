@@ -1,0 +1,2 @@
+{"case_id":"E1","category":"normal","difficulty":"easy","report_date":"2026-12-05","update_text":"Underbody jig checking is 70% complete, planned for 9 Dec. Owner Anil.","activities":[{"activity_name":"Underbody Jig Checking","owner":"Anil","planned_date":"2026-12-09","progress_pct":70,"blocker":null,"blocker_category":null}],"stages":["extractor","classifier","validator","summariser"]}
+{"case_id":"E2","category":"edge","difficulty":"easy","report_date":"2026-12-05","update_text":"Anyone up for cricket after shift today?","out_of_scope":true,"activities":[]}

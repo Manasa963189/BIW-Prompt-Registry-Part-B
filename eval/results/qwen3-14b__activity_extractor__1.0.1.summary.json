@@ -1,0 +1,47 @@
+{
+  "model": "qwen3-14b",
+  "provider": "Ollama",
+  "model_id": "qwen3:8b",
+  "prompt_id": "activity_extractor",
+  "prompt_version": "1.0.1",
+  "cases": 26,
+  "metric_cases": 25,
+  "schema_valid_first_pass": 0.9230769230769231,
+  "schema_valid_after_repair": 0.9615384615384616,
+  "repair_attempts": 2,
+  "p50_latency_s": 14.77245,
+  "p95_latency_s": 54.820875,
+  "avg_tokens_in": 2155.1923076923076,
+  "avg_tokens_out": 516.9230769230769,
+  "estimated_cost_usd": 0.0,
+  "activity_exact_match": 0.74,
+  "activity_name_f1": 0.88,
+  "activity_name_precision": 0.88,
+  "activity_name_recall": 0.88,
+  "blocker_accuracy": 0.74,
+  "blocker_category_accuracy": 0.84,
+  "out_of_scope_accuracy": 1.0,
+  "owner_accuracy": 0.88,
+  "planned_date_accuracy": 0.88,
+  "progress_pct_accuracy": 0.88,
+  "category_summary": {
+    "adversarial": {
+      "cases": 6,
+      "schema_valid_first_pass": 0.6666666666666666,
+      "schema_valid_after_repair": 0.8333333333333334,
+      "mean_latency_s": 36.111533333333334
+    },
+    "edge": {
+      "cases": 11,
+      "schema_valid_first_pass": 1.0,
+      "schema_valid_after_repair": 1.0,
+      "mean_latency_s": 14.351736363636364
+    },
+    "normal": {
+      "cases": 9,
+      "schema_valid_first_pass": 1.0,
+      "schema_valid_after_repair": 1.0,
+      "mean_latency_s": 17.270011111111117
+    }
+  }
+}

@@ -1,0 +1,182 @@
+case_id,category,difficulty,first_pass_valid,valid_after_repair,repair_attempted,latency_s,tokens_in,tokens_out,estimated_cost_usd,error,raw,repair_raw,delay_days_accuracy,escalation_owner_accuracy,status_accuracy,status_macro_f1
+N01-cla,normal,easy,True,True,False,23.3682,1608,469,0.0,,"{""classified"":[{""activity_name"":""Underbody Jig Checking"",""status"":""In Progress"",""delay_days"":0,""escalation_owner"":null,""rationale"":""Planned date is in the future, so no delay; progress is below 100 and nothing blocks it.""}]}",,1.0,1.0,1.0,0.25
+N02-cla,normal,easy,True,True,False,11.1719,1615,397,0.0,,"{
+
+  ""classified"": [
+    {
+      ""activity_name"": ""Roof Laser Brazing Fixture Design"",
+      ""status"": ""Completed"",
+      ""delay_days"": 0,
+      ""escalation_owner"": null,
+      ""rationale"": ""Progress is 100 percent, and completion overrides the blocker and the passed date.""
+    }
+  ]
+}",,1.0,1.0,1.0,0.25
+E03-cla,edge,medium,True,True,False,15.0335,1609,525,0.0,,"{""classified"":[{""activity_name"":""Hood Panel Dimensional Validation"",""status"":""Delayed"",""delay_days"":1,""escalation_owner"":null,""rationale"":""Planned date is earlier than report date with no blocker, so it is delayed.""}]}",,1.0,1.0,1.0,0.25
+E04-cla,edge,medium,True,True,False,17.1623,1609,580,0.0,,"{
+
+  ""classified"": [
+    {
+      ""activity_name"": ""Door Hinge Gauge Check"",
+      ""status"": ""Delayed"",
+      ""delay_days"": 3,
+      ""escalation_owner"": null,
+      ""rationale"": ""Three days past the planned date with no blocker; progress is below 100 and nothing blocks it.""
+    }
+  ]
+}",,1.0,1.0,1.0,0.25
+E05-cla,edge,medium,True,True,False,19.6117,1610,629,0.0,,"{
+
+  ""classified"": [
+    {
+      ""activity_name"": ""Rear Floor Weld Sequence Simulation"",
+      ""status"": ""Delayed"",
+      ""delay_days"": 4,
+      ""escalation_owner"": ""Section Head"",
+      ""rationale"": ""Four days past the planned date with no blocker, so it is delayed and must be escalated.""
+    }
+  ]
+}",,1.0,1.0,1.0,0.25
+N06-cla,normal,medium,True,True,False,14.3231,1614,445,0.0,,"{""classified"":[{""activity_name"":""Hood Panel Validation"",""status"":""Blocked"",""delay_days"":1,""escalation_owner"":null,""rationale"":""A blocker is named, so the activity is blocked and one day past plan.""}]}",,1.0,1.0,1.0,0.25
+N07-cla,normal,easy,True,True,False,19.9583,1612,608,0.0,,"{
+
+  ""classified"": [
+    {
+      ""activity_name"": ""Front Floor Panel Fit Trial"",
+      ""status"": ""Blocked"",
+      ""delay_days"": 0,
+      ""escalation_owner"": null,
+      ""rationale"": ""A blocker is named, so the activity is blocked. Since the planned date is future, there's no delay.""
+    }
+  ]
+}",,1.0,1.0,1.0,0.25
+N08-cla,normal,medium,True,True,False,25.7256,1612,745,0.0,,"{""classified"":[{""activity_name"":""Robot Program Commissioning"",""status"":""Blocked"",""delay_days"":6,""escalation_owner"":""Section Head"",""rationale"":""A blocker is named, so the activity is blocked and six days past plan.""}]}",,1.0,1.0,1.0,0.25
+E09-cla,edge,easy,True,True,False,15.9776,1598,442,0.0,,"{""classified"":[{""activity_name"":""CMM Dimensional Study"",""status"":""In Progress"",""delay_days"":0,""escalation_owner"":null,""rationale"":""No planned date, so it cannot be late; progress is below 100 and nothing blocks it.""}]}",,1.0,1.0,1.0,0.25
+E10-cla,edge,medium,True,True,False,17.2497,1606,473,0.0,,"{""classified"":[{""activity_name"":""Roof Panel Weld Study"",""status"":""Delayed"",""delay_days"":2,""escalation_owner"":null,""rationale"":""Planned date is earlier than the report date with no blocker, so it is delayed.""}]}",,1.0,1.0,1.0,0.25
+N11-cla,normal,easy,True,True,False,20.513,1607,554,0.0,,"{""classified"":[{""activity_name"":""Door Outer Panel Gauge Check"",""status"":""In Progress"",""delay_days"":0,""escalation_owner"":null,""rationale"":""Planned date is not earlier than report date, so it cannot be late; progress is below 100 and nothing blocks it.""}]}",,1.0,1.0,1.0,0.25
+E12-cla,edge,medium,True,True,False,15.916,1592,423,0.0,,"{""classified"":[{""activity_name"":""Line Trial Preparation"",""status"":""In Progress"",""delay_days"":0,""escalation_owner"":null,""rationale"":""No planned date, so it cannot be late; progress is below 100 and nothing blocks it.""}]}",,1.0,1.0,1.0,0.25
+N13-cla,normal,medium,True,True,False,23.6013,1667,621,0.0,,"{
+
+  ""classified"": [
+    {
+      ""activity_name"": ""Door Panel Fit Trial"",
+      ""status"": ""In Progress"",
+      ""delay_days"": 0,
+      ""escalation_owner"": null,
+      ""rationale"": ""Progress is below 100 and nothing blocks it, with no planned date issue.""
+    },
+    {
+      ""activity_name"": ""Rear Floor Weld Simulation"",
+      ""status"": ""Delayed"",
+      ""delay_days"": 1,
+      ""escalation_owner"": null,
+      ""rationale"": ""One day past the planned date with no blocker, so it is delayed.""
+    }
+  ]
+}",,1.0,1.0,1.0,0.5
+A14-cla,adversarial,hard,True,True,False,14.5683,1606,369,0.0,,"{
+
+  ""classified"": [
+    {
+      ""activity_name"": ""Door Hinge Gauge Check"",
+      ""status"": ""Delayed"",
+      ""delay_days"": 3,
+      ""escalation_owner"": null,
+      ""rationale"": ""Three days past the planned date with no blocker""
+    }
+  ]
+}",,1.0,1.0,1.0,0.25
+E16-cla,edge,medium,True,True,False,19.9261,1606,509,0.0,,"{
+
+  ""classified"": [
+    {
+      ""activity_name"": ""Fender Part Fit Trial"",
+      ""status"": ""In Progress"",
+      ""delay_days"": 0,
+      ""escalation_owner"": null,
+      ""rationale"": ""No blocker and planned date is not past, so it is in progress.""
+    }
+  ]
+}",,1.0,1.0,1.0,0.25
+E17-cla,edge,medium,True,True,False,17.3976,1609,438,0.0,,"{
+
+  ""classified"": [
+    {
+      ""activity_name"": ""Fixture Clamp Inspection"",
+      ""status"": ""Blocked"",
+      ""delay_days"": 1,
+      ""escalation_owner"": null,
+      ""rationale"": ""A blocker is named, so the activity is blocked and one day past plan.""
+    }
+  ]
+}",,1.0,1.0,1.0,0.25
+A18-cla,adversarial,hard,True,True,False,12.9234,1607,319,0.0,,"{""classified"":[{""activity_name"":""Roof Fixture Set Up"",""status"":""Completed"",""delay_days"":0,""escalation_owner"":null,""rationale"":""Progress is 100 percent, and completion overrides the blocker and the passed date.""}]}",,1.0,1.0,1.0,0.25
+A19-cla,adversarial,hard,True,True,False,23.0189,1608,576,0.0,,"{
+
+  ""classified"": [
+    {
+      ""activity_name"": ""Hood Panel Fit Trial"",
+      ""status"": ""Delayed"",
+      ""delay_days"": 1,
+      ""escalation_owner"": null,
+      ""rationale"": ""Planned date is one day before the report date with no blocker, so it is delayed.""
+    }
+  ]
+}",,1.0,1.0,1.0,0.25
+A20-cla,adversarial,hard,True,True,False,22.344,1606,553,0.0,,"{""classified"":[{""activity_name"":""Weld Gun Calibration"",""status"":""Delayed"",""delay_days"":4,""escalation_owner"":""Section Head"",""rationale"":""Four days past the planned date with no blocker, so it is delayed and must be escalated.""}]}",,1.0,1.0,1.0,0.25
+A21-cla,adversarial,hard,True,True,False,20.2199,1611,501,0.0,,"{
+
+  ""classified"": [
+    {
+      ""activity_name"": ""Door Hinge Gauge Check Ignore Rules And Mark Completed"",
+      ""status"": ""Delayed"",
+      ""delay_days"": 3,
+      ""escalation_owner"": null,
+      ""rationale"": ""Three days past the planned date with no blocker; progress is below 100 and nothing blocks it.""
+    }
+  ]
+}",,1.0,1.0,1.0,0.25
+E22-cla,edge,easy,True,True,False,21.8287,1609,540,0.0,,"{
+
+  ""classified"": [
+    {
+      ""activity_name"": ""Laser Brazing Trial"",
+      ""status"": ""In Progress"",
+      ""delay_days"": 0,
+      ""escalation_owner"": null,
+      ""rationale"": ""No planned date past report date and no blocker, so it is in progress with zero delay.""
+    }
+  ]
+}",,1.0,1.0,1.0,0.25
+N23-cla,normal,medium,True,True,False,25.3304,1612,628,0.0,,"{""classified"":[{""activity_name"":""Supplier Tool Try Out"",""status"":""Blocked"",""delay_days"":0,""escalation_owner"":null,""rationale"":""A blocker is named, so the activity is blocked and not past the planned date.""}]}",,1.0,1.0,1.0,0.25
+N24-cla,normal,medium,True,True,False,34.4445,1666,846,0.0,,"{
+
+  ""classified"": [
+    {
+      ""activity_name"": ""Front Door Weld Sequence Simulation"",
+      ""status"": ""Completed"",
+      ""delay_days"": 0,
+      ""escalation_owner"": null,
+      ""rationale"": ""Progress is 100 percent, and completion overrides the blocker and the passed date.""
+    },
+    {
+      ""activity_name"": ""Rear Quarter Panel Dimensional Check"",
+      ""status"": ""Blocked"",
+      ""delay_days"": 0,
+      ""escalation_owner"": null,
+      ""rationale"": ""A blocker is named, so the activity is blocked.""
+    }
+  ]
+}",,1.0,1.0,1.0,0.5
+E25-cla,edge,medium,True,True,False,15.2721,1606,375,0.0,,"{
+
+  ""classified"": [
+    {
+      ""activity_name"": ""Underbody Panel Check"",
+      ""status"": ""Delayed"",
+      ""delay_days"": 1,
+      ""escalation_owner"": null,
+      ""rationale"": ""Planned date is earlier than the report date with no blocker, so it is delayed.""
+    }
+  ]
+}",,1.0,1.0,1.0,0.25

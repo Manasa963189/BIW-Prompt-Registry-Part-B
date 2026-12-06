@@ -1,0 +1,42 @@
+{
+  "model": "deepseek-r1-0528",
+  "provider": "Ollama",
+  "model_id": "deepseek-r1:8b",
+  "prompt_id": "rule_validator",
+  "prompt_version": "1.0.1",
+  "cases": 24,
+  "metric_cases": 14,
+  "schema_valid_first_pass": 0.3333333333333333,
+  "schema_valid_after_repair": 0.5833333333333334,
+  "repair_attempts": 16,
+  "p50_latency_s": 141.1694,
+  "p95_latency_s": 241.1828999999999,
+  "avg_tokens_in": 3133.0416666666665,
+  "avg_tokens_out": 3283.4583333333335,
+  "estimated_cost_usd": 0.0,
+  "passed_accuracy": 0.9285714285714286,
+  "violation_count_abs_error": 0.07142857142857142,
+  "violation_f1": 0.9285714285714286,
+  "violation_precision": 0.9285714285714286,
+  "violation_recall": 0.9285714285714286,
+  "category_summary": {
+    "adversarial": {
+      "cases": 5,
+      "schema_valid_first_pass": 0.4,
+      "schema_valid_after_repair": 0.4,
+      "mean_latency_s": 128.86584
+    },
+    "edge": {
+      "cases": 10,
+      "schema_valid_first_pass": 0.5,
+      "schema_valid_after_repair": 0.8,
+      "mean_latency_s": 96.12012000000001
+    },
+    "normal": {
+      "cases": 9,
+      "schema_valid_first_pass": 0.1111111111111111,
+      "schema_valid_after_repair": 0.4444444444444444,
+      "mean_latency_s": 170.2510111111111
+    }
+  }
+}

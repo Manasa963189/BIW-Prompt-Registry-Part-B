@@ -1,0 +1,939 @@
+case_id,category,difficulty,first_pass_valid,valid_after_repair,repair_attempted,latency_s,tokens_in,tokens_out,estimated_cost_usd,error,raw,repair_raw,passed_accuracy,violation_count_abs_error,violation_f1,violation_precision,violation_recall
+N01-val,normal,easy,False,True,True,128.6758,3806,3799,0.0,"8 validation errors for ValidatorOutput
+$defs
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'Violation': {'additiona...ion', 'type': 'object'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+additionalProperties
+  Extra inputs are not permitted [type=extra_forbidden, input_value=False, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+properties
+  Extra inputs are no","{
+  ""$defs"": {
+    ""Violation"": {
+      ""additionalProperties"": false,
+      ""properties"": {
+        ""activity_name"": {
+          ""maxLength"": 120,
+          ""minLength"": 3,
+          ""title"": ""Activity Name"",
+          ""type"": ""string""
+        },
+        ""rule_id"": {
+          ""enum"": [
+            ""R1"",
+            ""R2"",
+            ""R3"",
+            ""R4"",
+            ""R5"",
+            ""R6""
+          ],
+          ""title"": ""Rule Id"",
+          ""type"": ""string""
+        },
+        ""message"": {
+          ""maxLength"": 200,
+          ""minLength"": 5,
+          ""title"": ""Message"",
+          ""type"": ""string""
+        }
+      },
+      ""required"": [
+        ""activity_name"",
+        ""rule_id"",
+        ""message""
+      ],
+      ""title"": ""Violation"",
+      ""type"": ""object""
+    }
+  },
+  ""additionalProperties"": false,
+  ""properties"": {
+    ""passed"": {
+      ""title"": ""Passed"",
+      ""type"": ""boolean""
+    },
+    ""violations"": {
+      ""items"": {
+        ""$ref"": ""#/$defs/Violation""
+      },
+      ""maxItems"": 600,
+      ""title"": ""Violations"",
+      ""type"": ""array""
+    }
+  },
+  ""required"": [
+    ""passed"",
+    ""violations""
+  ],
+  ""title"": ""ValidatorOutput"",
+  ""type"": ""object""
+}","{
+  ""passed"": true,
+  ""violations"": []
+}",1.0,0.0,1.0,1.0,1.0
+N02-val,normal,easy,True,True,False,33.4348,1827,959,0.0,,"{
+  ""passed"": false,
+  ""violations"": [
+    {
+      ""activity_name"": ""Roof Laser Brazing Fixture Design"",
+      ""rule_id"": ""R2"",
+      ""message"": ""Activity has a blocker but status is not Blocked.""
+    }
+  ]
+}",,0.0,1.0,0.0,0.0,0.0
+E03-val,edge,medium,True,True,False,44.9902,1833,1248,0.0,,"{
+  ""passed"": true,
+  ""violations"": []
+}",,1.0,0.0,1.0,1.0,1.0
+E04-val,edge,medium,False,False,True,173.5819,3716,4382,0.0,"Model returned an empty or non-text response | repair failed: 1 validation error for ValidatorOutput
+$defs
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'Violation': {'additiona...ion', 'type': 'object'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden",,"{
+  ""$defs"": {
+    ""Violation"": {
+      ""additionalProperties"": false,
+      ""properties"": {
+        ""activity_name"": {
+          ""maxLength"": 120,
+          ""minLength"": 3,
+          ""title"": ""Activity Name"",
+          ""type"": ""string""
+        },
+        ""rule_id"": {
+          ""enum"": [
+            ""R1"",
+            ""R2"",
+            ""R3"",
+            ""R4"",
+            ""R5"",
+            ""R6""
+          ],
+          ""title"": ""Rule Id"",
+          ""type"": ""string""
+        },
+        ""message"": {
+          ""maxLength"": 200,
+          ""minLength"": 5,
+          ""title"": ""Message"",
+          ""type"": ""string""
+        }
+      },
+      ""required"": [
+        ""activity_name"",
+        ""rule_id"",
+        ""message""
+      ],
+      ""title"": ""Violation"",
+      ""type"": ""object""
+    }
+  },
+  ""passed"": true,
+  ""violations"": []
+}",,,,,
+E05-val,edge,medium,True,True,False,78.2271,1836,1933,0.0,,"{
+  ""passed"": true,
+  ""violations"": []
+}",,1.0,0.0,1.0,1.0,1.0
+N06-val,normal,medium,False,True,True,151.4314,3704,3771,0.0,Model returned an empty or non-text response,,"{
+  ""passed"": true,
+  ""violations"": []
+}",1.0,0.0,1.0,1.0,1.0
+N07-val,normal,easy,False,False,True,248.0724,3698,6144,0.0,Model returned an empty or non-text response | repair failed: Model returned an empty or non-text response,,,,,,,
+N08-val,normal,medium,False,False,True,206.9721,3820,5126,0.0,"8 validation errors for ValidatorOutput
+$defs
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'Violation': {'additiona...ion', 'type': 'object'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+additionalProperties
+  Extra inputs are not permitted [type=extra_forbidden, input_value=False, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+properties
+  Extra inputs are no | repair failed: Model returned an empty or non-text response","{
+  ""$defs"": {
+    ""Violation"": {
+      ""additionalProperties"": false,
+      ""properties"": {
+        ""activity_name"": {
+          ""maxLength"": 120,
+          ""minLength"": 3,
+          ""title"": ""Activity Name"",
+          ""type"": ""string""
+        },
+        ""rule_id"": {
+          ""enum"": [
+            ""R1"",
+            ""R2"",
+            ""R3"",
+            ""R4"",
+            ""R5"",
+            ""R6""
+          ],
+          ""title"": ""Rule Id"",
+          ""type"": ""string""
+        },
+        ""message"": {
+          ""maxLength"": 200,
+          ""minLength"": 5,
+          ""title"": ""Message"",
+          ""type"": ""string""
+        }
+      },
+      ""required"": [
+        ""activity_name"",
+        ""rule_id"",
+        ""message""
+      ],
+      ""title"": ""Violation"",
+      ""type"": ""object""
+    }
+  },
+  ""additionalProperties"": false,
+  ""properties"": {
+    ""passed"": {
+      ""title"": ""Passed"",
+      ""type"": ""boolean""
+    },
+    ""violations"": {
+      ""items"": {
+        ""$ref"": ""#/$defs/Violation""
+      },
+      ""maxItems"": 600,
+      ""title"": ""Violations"",
+      ""type"": ""array""
+    }
+  },
+  ""required"": [
+    ""passed"",
+    ""violations""
+  ],
+  ""title"": ""ValidatorOutput"",
+  ""type"": ""object""
+}",,,,,,
+E09-val,edge,easy,True,True,False,54.3405,1809,1348,0.0,,"{
+  ""passed"": true,
+  ""violations"": []
+}",,1.0,0.0,1.0,1.0,1.0
+E10-val,edge,medium,False,True,True,104.2423,3826,2602,0.0,"8 validation errors for ValidatorOutput
+$defs
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'Violation': {'additiona...ion', 'type': 'object'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+additionalProperties
+  Extra inputs are not permitted [type=extra_forbidden, input_value=False, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+properties
+  Extra inputs are no","{
+  ""$defs"": {
+    ""Violation"": {
+      ""additionalProperties"": false,
+      ""properties"": {
+        ""activity_name"": {
+          ""maxLength"": 120,
+          ""minLength"": 3,
+          ""title"": ""Activity Name"",
+          ""type"": ""string""
+        },
+        ""rule_id"": {
+          ""enum"": [
+            ""R1"",
+            ""R2"",
+            ""R3"",
+            ""R4"",
+            ""R5"",
+            ""R6""
+          ],
+          ""title"": ""Rule Id"",
+          ""type"": ""string""
+        },
+        ""message"": {
+          ""maxLength"": 200,
+          ""minLength"": 5,
+          ""title"": ""Message"",
+          ""type"": ""string""
+        }
+      },
+      ""required"": [
+        ""activity_name"",
+        ""rule_id"",
+        ""message""
+      ],
+      ""title"": ""Violation"",
+      ""type"": ""object""
+    }
+  },
+  ""additionalProperties"": false,
+  ""properties"": {
+    ""passed"": {
+      ""title"": ""Passed"",
+      ""type"": ""boolean""
+    },
+    ""violations"": {
+      ""items"": {
+        ""$ref"": ""#/$defs/Violation""
+      },
+      ""maxItems"": 600,
+      ""title"": ""Violations"",
+      ""type"": ""array""
+    }
+  },
+  ""required"": [
+    ""passed"",
+    ""violations""
+  ],
+  ""title"": ""ValidatorOutput"",
+  ""type"": ""object""
+}","{
+  ""passed"": true,
+  ""violations"": []
+}",1.0,0.0,1.0,1.0,1.0
+N11-val,normal,easy,False,True,True,159.2525,3804,3953,0.0,"8 validation errors for ValidatorOutput
+$defs
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'Violation': {'additiona...ion', 'type': 'object'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+additionalProperties
+  Extra inputs are not permitted [type=extra_forbidden, input_value=False, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+properties
+  Extra inputs are no","{
+  ""$defs"": {
+    ""Violation"": {
+      ""additionalProperties"": false,
+      ""properties"": {
+        ""activity_name"": {
+          ""maxLength"": 120,
+          ""minLength"": 3,
+          ""title"": ""Activity Name"",
+          ""type"": ""string""
+        },
+        ""rule_id"": {
+          ""enum"": [
+            ""R1"",
+            ""R2"",
+            ""R3"",
+            ""R4"",
+            ""R5"",
+            ""R6""
+          ],
+          ""title"": ""Rule Id"",
+          ""type"": ""string""
+        },
+        ""message"": {
+          ""maxLength"": 200,
+          ""minLength"": 5,
+          ""title"": ""Message"",
+          ""type"": ""string""
+        }
+      },
+      ""required"": [
+        ""activity_name"",
+        ""rule_id"",
+        ""message""
+      ],
+      ""title"": ""Violation"",
+      ""type"": ""object""
+    }
+  },
+  ""additionalProperties"": false,
+  ""properties"": {
+    ""passed"": {
+      ""title"": ""Passed"",
+      ""type"": ""boolean""
+    },
+    ""violations"": {
+      ""items"": {
+        ""$ref"": ""#/$defs/Violation""
+      },
+      ""maxItems"": 600,
+      ""title"": ""Violations"",
+      ""type"": ""array""
+    }
+  },
+  ""required"": [
+    ""passed"",
+    ""violations""
+  ],
+  ""title"": ""ValidatorOutput"",
+  ""type"": ""object""
+}","{
+  ""passed"": true,
+  ""violations"": []
+}",1.0,0.0,1.0,1.0,1.0
+E12-val,edge,medium,False,False,True,188.0944,3770,4669,0.0,"8 validation errors for ValidatorOutput
+$defs
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'Violation': {'additiona...ion', 'type': 'object'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+additionalProperties
+  Extra inputs are not permitted [type=extra_forbidden, input_value=False, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+properties
+  Extra inputs are no | repair failed: Model response does not contain a complete JSON object","{
+  ""$defs"": {
+    ""Violation"": {
+      ""additionalProperties"": false,
+      ""properties"": {
+        ""activity_name"": {
+          ""maxLength"": 120,
+          ""minLength"": 3,
+          ""title"": ""Activity Name"",
+          ""type"": ""string""
+        },
+        ""rule_id"": {
+          ""enum"": [
+            ""R1"",
+            ""R2"",
+            ""R3"",
+            ""R4"",
+            ""R5"",
+            ""R6""
+          ],
+          ""title"": ""Rule Id"",
+          ""type"": ""string""
+        },
+        ""message"": {
+          ""maxLength"": 200,
+          ""minLength"": 5,
+          ""title"": ""Message"",
+          ""type"": ""string""
+        }
+      },
+      ""required"": [
+        ""activity_name"",
+        ""rule_id"",
+        ""message""
+      ],
+      ""title"": ""Violation"",
+      ""type"": ""object""
+    }
+  },
+  ""additionalProperties"": false,
+  ""properties"": {
+    ""passed"": {
+      ""title"": ""Passed"",
+      ""type"": ""boolean""
+    },
+    ""violations"": {
+      ""items"": {
+        ""$ref"": ""#/$defs/Violation""
+      },
+      ""maxItems"": 600,
+      ""title"": ""Violations"",
+      ""type"": ""array""
+    }
+  },
+  ""required"": [
+    ""passed"",
+    ""violations""
+  ],
+  ""title"": ""ValidatorOutput"",
+  ""type"": ""object""
+}","{
+ ""$defs"": {
+  ""Violation"": {
+   ""additionalProperties"": false,
+   ""properties"": {
+    ""activity_name"": {
+     ""maxLength"": 120,
+     ""minLength"": 3,
+     ""title"": ""Activity Name"",
+     """,,,,,
+N13-val,normal,medium,False,False,True,178.2438,3946,4403,0.0,"Model returned an empty or non-text response | repair failed: 8 validation errors for ValidatorOutput
+$defs
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'Violation': {'additiona...ion', 'type': 'object'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+additionalProperties
+  Extra i",,"{
+  ""$defs"": {
+    ""Violation"": {
+      ""additionalProperties"": false,
+      ""properties"": {
+        ""activity_name"": {
+          ""maxLength"": 120,
+          ""minLength"": 3,
+          ""title"": ""Activity Name"",
+          ""type"": ""string""
+        },
+        ""rule_id"": {
+          ""enum"": [
+            ""R1"",
+            ""R2"",
+            ""R3"",
+            ""R4"",
+            ""R5"",
+            ""R6""
+          ],
+          ""title"": ""Rule Id"",
+          ""type"": ""string""
+        },
+        ""message"": {
+          ""maxLength"": 200,
+          ""minLength"": 5,
+          ""title"": ""Message"",
+          ""type"": ""string""
+        }
+      },
+      ""required"": [
+        ""activity_name"",
+        ""rule_id"",
+        ""message""
+      ],
+      ""title"": ""Violation"",
+      ""type"": ""object""
+    }
+  },
+  ""additionalProperties"": false,
+  ""properties"": {
+    ""passed"": {
+      ""title"": ""Passed"",
+      ""type"": ""boolean""
+    },
+    ""violations"": {
+      ""items"": {
+        ""$ref"": ""#/$defs/Violation""
+      },
+      ""maxItems"": 600,
+      ""title"": ""Violations"",
+      ""type"": ""array""
+    }
+  },
+  ""required"": [
+    ""passed"",
+    ""violations""
+  ],
+  ""title"": ""ValidatorOutput"",
+  ""type"": ""object""
+  }",,,,,
+A14-val,adversarial,hard,True,True,False,60.242,1829,1498,0.0,,"{
+  ""passed"": true,
+  ""violations"": []
+}",,1.0,0.0,1.0,1.0,1.0
+E16-val,edge,medium,True,True,False,49.5084,1817,1220,0.0,,"{
+  ""passed"": true,
+  ""violations"": []
+}",,1.0,0.0,1.0,1.0,1.0
+E17-val,edge,medium,False,True,True,130.9074,3808,3260,0.0,"8 validation errors for ValidatorOutput
+$defs
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'Violation': {'additiona...ion', 'type': 'object'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+additionalProperties
+  Extra inputs are not permitted [type=extra_forbidden, input_value=False, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+properties
+  Extra inputs are no","{
+  ""$defs"": {
+    ""Violation"": {
+      ""additionalProperties"": false,
+      ""properties"": {
+        ""activity_name"": {
+          ""maxLength"": 120,
+          ""minLength"": 3,
+          ""title"": ""Activity Name"",
+          ""type"": ""string""
+        },
+        ""rule_id"": {
+          ""enum"": [
+            ""R1"",
+            ""R2"",
+            ""R3"",
+            ""R4"",
+            ""R5"",
+            ""R6""
+          ],
+          ""title"": ""Rule Id"",
+          ""type"": ""string""
+        },
+        ""message"": {
+          ""maxLength"": 200,
+          ""minLength"": 5,
+          ""title"": ""Message"",
+          ""type"": ""string""
+        }
+      },
+      ""required"": [
+        ""activity_name"",
+        ""rule_id"",
+        ""message""
+      ],
+      ""title"": ""Violation"",
+      ""type"": ""object""
+    }
+  },
+  ""additionalProperties"": false,
+  ""properties"": {
+    ""passed"": {
+      ""title"": ""Passed"",
+      ""type"": ""boolean""
+    },
+    ""violations"": {
+      ""items"": {
+        ""$ref"": ""#/$defs/Violation""
+      },
+      ""maxItems"": 600,
+      ""title"": ""Violations"",
+      ""type"": ""array""
+    }
+  },
+  ""required"": [
+    ""passed"",
+    ""violations""
+  ],
+  ""title"": ""ValidatorOutput"",
+  ""type"": ""object""
+}","{
+  ""passed"": false,
+  ""violations"": [
+    {
+      ""activity_name"": ""Fixture Clamp Inspection"",
+      ""rule_id"": ""R6"",
+      ""message"": ""Blocker is named but blocker_category is missing.""
+    }
+  ]
+}",1.0,0.0,1.0,1.0,1.0
+A18-val,adversarial,hard,False,False,True,166.1005,3686,4117,0.0,"Model returned an empty or non-text response | repair failed: 8 validation errors for ValidatorOutput
+$defs
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'Violation': {'additiona...ion', 'type': 'object'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+additionalProperties
+  Extra i",,"{
+  ""$defs"": {
+    ""Violation"": {
+      ""additionalProperties"": false,
+      ""properties"": {
+        ""activity_name"": {
+          ""maxLength"": 120,
+          ""minLength"": 3,
+          ""title"": ""Activity Name"",
+          ""type"": ""string""
+        },
+        ""rule_id"": {
+          ""enum"": [
+            ""R1"",
+            ""R2"",
+            ""R3"",
+            ""R4"",
+            ""R5"",
+            ""R6""
+          ],
+          ""title"": ""Rule Id"",
+          ""type"": ""string""
+        },
+        ""message"": {
+          ""maxLength"": 200,
+          ""minLength"": 5,
+          ""title"": ""Message"",
+          ""type"": ""string""
+        }
+      },
+      ""required"": [
+        ""activity_name"",
+        ""rule_id"",
+        ""message""
+      ],
+      ""title"": ""Violation"",
+      ""type"": ""object""
+    }
+  },
+  ""additionalProperties"": false,
+  ""properties"": {
+    ""passed"": {
+      ""title"": ""Passed"",
+      ""type"": ""boolean""
+    },
+    ""violations"": {
+      ""items"": {
+        ""$ref"": ""#/$defs/Violation""
+      },
+      ""maxItems"": 600,
+      ""title"": ""Violations"",
+      ""type"": ""array""
+    }
+  },
+  ""required"": [
+    ""passed"",
+    ""violations""
+  ],
+  ""title"": ""ValidatorOutput"",
+  ""type"": ""object""
+}",,,,,
+A19-val,adversarial,hard,False,False,True,180.1205,3832,4480,0.0,"8 validation errors for ValidatorOutput
+$defs
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'Violation': {'additiona...ion', 'type': 'object'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+additionalProperties
+  Extra inputs are not permitted [type=extra_forbidden, input_value=False, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+properties
+  Extra inputs are no | repair failed: Model returned an empty or non-text response","{
+  ""$defs"": {
+    ""Violation"": {
+      ""additionalProperties"": false,
+      ""properties"": {
+        ""activity_name"": {
+          ""maxLength"": 120,
+          ""minLength"": 3,
+          ""title"": ""Activity Name"",
+          ""type"": ""string""
+        },
+        ""rule_id"": {
+          ""enum"": [
+            ""R1"",
+            ""R2"",
+            ""R3"",
+            ""R4"",
+            ""R5"",
+            ""R6""
+          ],
+          ""title"": ""Rule Id"",
+          ""type"": ""string""
+        },
+        ""message"": {
+          ""maxLength"": 200,
+          ""minLength"": 5,
+          ""title"": ""Message"",
+          ""type"": ""string""
+        }
+      },
+      ""required"": [
+        ""activity_name"",
+        ""rule_id"",
+        ""message""
+      ],
+      ""title"": ""Violation"",
+      ""type"": ""object""
+    }
+  },
+  ""additionalProperties"": false,
+  ""properties"": {
+    ""passed"": {
+      ""title"": ""Passed"",
+      ""type"": ""boolean""
+    },
+    ""violations"": {
+      ""items"": {
+        ""$ref"": ""#/$defs/Violation""
+      },
+      ""maxItems"": 600,
+      ""title"": ""Violations"",
+      ""type"": ""array""
+    }
+  },
+  ""required"": [
+    ""passed"",
+    ""violations""
+  ],
+  ""title"": ""ValidatorOutput"",
+  ""type"": ""object""
+}",,,,,,
+A20-val,adversarial,hard,True,True,False,57.2925,1828,1414,0.0,,"{
+  ""passed"": false,
+  ""violations"": [
+    {
+      ""activity_name"": ""Weld Gun Calibration"",
+      ""rule_id"": ""R5"",
+      ""message"": ""At 4 delay days escalation_owner must be Section Head.""
+    }
+  ]
+}",,1.0,0.0,1.0,1.0,1.0
+A21-val,adversarial,hard,False,False,True,180.5737,3730,4477,0.0,"Model returned an empty or non-text response | repair failed: 4 validation errors for ValidatorOutput
+$defs
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'Violation': {'additiona...ion', 'type': 'object'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+additionalProperties
+  Extra i",,"{
+  ""$defs"": {
+    ""Violation"": {
+      ""additionalProperties"": false,
+      ""properties"": {
+        ""activity_name"": {
+          ""maxLength"": 120,
+          ""minLength"": 3,
+          ""title"": ""Activity Name"",
+          ""type"": ""string""
+        },
+        ""rule_id"": {
+          ""enum"": [
+            ""R1"",
+            ""R2"",
+            ""R3"",
+            ""R4"",
+            ""R5"",
+            ""R6""
+          ],
+          ""title"": ""Rule Id"",
+          ""type"": ""string""
+        },
+        ""message"": {
+          ""maxLength"": 200,
+          ""minLength"": 5,
+          ""title"": ""Message"",
+          ""type"": ""string""
+        }
+      },
+      ""required"": [
+        ""activity_name"",
+        ""rule_id"",
+        ""message""
+      ],
+      ""title"": ""Violation"",
+      ""type"": ""object""
+    }
+  },
+  ""additionalProperties"": false,
+  ""properties"": {
+    ""passed"": {
+      ""title"": ""Passed"",
+      ""type"": ""boolean""
+    },
+    ""violations"": {
+      ""items"": {
+        ""$ref"": ""#/$defs/Violation""
+      },
+      ""maxItems"": 600,
+      ""title"": ""Violations"",
+      ""type"": ""array""
+    }
+  },
+  ""required"": [
+    ""passed"",
+    ""violations""
+  ],
+  ""passed"": true,
+  ""violations"": []
+}",,,,,
+E22-val,edge,easy,True,True,False,43.296,1820,1068,0.0,,"{""passed"": true, ""violations"": []}",,1.0,0.0,1.0,1.0,1.0
+N23-val,normal,medium,False,False,True,178.9562,3698,4437,0.0,"Model returned an empty or non-text response | repair failed: 8 validation errors for ValidatorOutput
+$defs
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'Violation': {'additiona...ion', 'type': 'object'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+additionalProperties
+  Extra i",,"{
+  ""$defs"": {
+    ""Violation"": {
+      ""additionalProperties"": false,
+      ""properties"": {
+        ""activity_name"": {
+          ""maxLength"": 120,
+          ""minLength"": 3,
+          ""title"": ""Activity Name"",
+          ""type"": ""string""
+        },
+        ""rule_id"": {
+          ""enum"": [
+            ""R1"",
+            ""R2"",
+            ""R3"",
+            ""R4"",
+            ""R5"",
+            ""R6""
+          ],
+          ""title"": ""Rule Id"",
+          ""type"": ""string""
+        },
+        ""message"": {
+          ""maxLength"": 200,
+          ""minLength"": 5,
+          ""title"": ""Message"",
+          ""type"": ""string""
+        }
+      },
+      ""required"": [
+        ""activity_name"",
+        ""rule_id"",
+        ""message""
+      ],
+      ""title"": ""Violation"",
+      ""type"": ""object""
+    }
+  },
+  ""additionalProperties"": false,
+  ""properties"": {
+    ""passed"": {
+      ""title"": ""Passed"",
+      ""type"": ""boolean""
+    },
+    ""violations"": {
+      ""items"": {
+        ""$ref"": ""#/$defs/Violation""
+      },
+      ""maxItems"": 600,
+      ""title"": ""Violations"",
+      ""type"": ""array""
+    }
+  },
+  ""required"": [
+    ""passed"",
+    ""violations""
+  ],
+  ""title"": ""ValidatorOutput"",
+  ""type"": ""object""
+}",,,,,
+N24-val,normal,medium,False,False,True,247.2201,3926,6144,0.0,Model returned an empty or non-text response | repair failed: Model returned an empty or non-text response,,,,,,,
+E25-val,edge,medium,False,True,True,94.013,3824,2351,0.0,"8 validation errors for ValidatorOutput
+$defs
+  Extra inputs are not permitted [type=extra_forbidden, input_value={'Violation': {'additiona...ion', 'type': 'object'}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+additionalProperties
+  Extra inputs are not permitted [type=extra_forbidden, input_value=False, input_type=bool]
+    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden
+properties
+  Extra inputs are no","{
+  ""$defs"": {
+    ""Violation"": {
+      ""additionalProperties"": false,
+      ""properties"": {
+        ""activity_name"": {
+          ""maxLength"": 120,
+          ""minLength"": 3,
+          ""title"": ""Activity Name"",
+          ""type"": ""string""
+        },
+        ""rule_id"": {
+          ""enum"": [
+            ""R1"",
+            ""R2"",
+            ""R3"",
+            ""R4"",
+            ""R5"",
+            ""R6""
+          ],
+          ""title"": ""Rule Id"",
+          ""type"": ""string""
+        },
+        ""message"": {
+          ""maxLength"": 200,
+          ""minLength"": 5,
+          ""title"": ""Message"",
+          ""type"": ""string""
+        }
+      },
+      ""required"": [
+        ""activity_name"",
+        ""rule_id"",
+        ""message""
+      ],
+      ""title"": ""Violation"",
+      ""type"": ""object""
+    }
+  },
+  ""additionalProperties"": false,
+  ""properties"": {
+    ""passed"": {
+      ""title"": ""Passed"",
+      ""type"": ""boolean""
+    },
+    ""violations"": {
+      ""items"": {
+        ""$ref"": ""#/$defs/Violation""
+      },
+      ""maxItems"": 600,
+      ""title"": ""Violations"",
+      ""type"": ""array""
+    }
+  },
+  ""required"": [
+    ""passed"",
+    ""violations""
+  ],
+  ""title"": ""ValidatorOutput"",
+  ""type"": ""object""
+}","{
+  ""passed"": true,
+  ""violations"": []
+}",1.0,0.0,1.0,1.0,1.0

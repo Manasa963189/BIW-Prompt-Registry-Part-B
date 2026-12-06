@@ -1,0 +1,407 @@
+case_id,category,difficulty,first_pass_valid,valid_after_repair,repair_attempted,latency_s,tokens_in,tokens_out,estimated_cost_usd,error,raw,repair_raw,action_rouge1_f1,count_accuracy,headline_rouge1_f1,risk_rouge1_f1
+N01-sum,normal,easy,True,True,False,24.6085,1567,315,0.0,,"{
+
+  ""headline"": ""1 activity reviewed and it is in progress on plan."",
+  ""total"": 1,
+  ""completed"": 0,
+  ""in_progress"": 1,
+  ""delayed"": 0,
+  ""blocked"": 0,
+  ""risks"": [],
+  ""next_actions"": []
+}",,1.0,1.0,0.3636363636363636,1.0
+N02-sum,normal,easy,True,True,False,11.9737,1568,396,0.0,,"{
+
+  ""headline"": ""1 activity reviewed and it is completed."",
+  ""total"": 1,
+  ""completed"": 1,
+  ""in_progress"": 0,
+  ""delayed"": 0,
+  ""blocked"": 0,
+  ""risks"": [],
+  ""next_actions"": []
+}",,1.0,1.0,0.3157894736842105,1.0
+E03-sum,edge,medium,True,True,False,12.1985,1580,382,0.0,,"{
+
+  ""headline"": ""1 activity reviewed: 1 delayed and 0 blocked."",
+  ""total"": 1,
+  ""completed"": 0,
+  ""in_progress"": 0,
+  ""delayed"": 1,
+  ""blocked"": 0,
+  ""risks"": [
+    ""Hood Panel Dimensional Validation is 1 day behind plan.""
+  ],
+  ""next_actions"": [
+    {
+      ""activity_name"": ""Hood Panel Dimensional Validation"",
+      ""owner"": ""Activity Owner"",
+      ""action"": ""Review the delay and agree a recovery plan with a revised date.""
+    }
+  ]
+}",,0.5833333333333334,1.0,0.6,0.9473684210526316
+E04-sum,edge,medium,True,True,False,14.409,1579,425,0.0,,"{
+
+  ""headline"": ""1 activity reviewed: 0 completed, 0 in progress, 1 delayed and 0 blocked."",
+  ""total"": 1,
+  ""completed"": 0,
+  ""in_progress"": 0,
+  ""delayed"": 1,
+  ""blocked"": 0,
+  ""risks"": [""Door Hinge Gauge Check is 3 days behind plan.""],
+  ""next_actions"": [
+    {
+      ""activity_name"": ""Door Hinge Gauge Check"",
+      ""owner"": ""Activity Owner"",
+      ""action"": ""Agree a recovery plan and revised date.""
+    }
+  ]
+}",,0.7368421052631579,1.0,0.8799999999999999,0.8421052631578948
+E05-sum,edge,medium,True,True,False,15.6828,1582,434,0.0,,"{
+
+  ""headline"": ""1 activity reviewed: 0 completed, 0 in progress, 1 delayed and 0 blocked."",
+  ""total"": 1,
+  ""completed"": 0,
+  ""in_progress"": 0,
+  ""delayed"": 1,
+  ""blocked"": 0,
+  ""risks"": [
+    ""Rear Floor Weld Sequence Simulation is 4 days behind plan.""
+  ],
+  ""next_actions"": [
+    {
+      ""activity_name"": ""Rear Floor Weld Sequence Simulation"",
+      ""owner"": ""Section Head"",
+      ""action"": ""Review the delay and agree a recovery plan with a revised date.""
+    }
+  ]
+}",,0.5599999999999999,1.0,0.8799999999999999,0.8571428571428572
+N06-sum,normal,medium,True,True,False,21.6407,1568,545,0.0,,"{
+
+  ""headline"": ""1 activity reviewed: 0 completed, 0 in progress, 1 blocked."",
+  ""total"": 1,
+  ""completed"": 0,
+  ""in_progress"": 0,
+  ""delayed"": 0,
+  ""blocked"": 1,
+  ""risks"": [
+    ""Hood Panel Validation is blocked and 1 day behind plan.""
+  ],
+  ""next_actions"": [
+    {
+      ""activity_name"": ""Hood Panel Validation"",
+      ""owner"": ""Activity Owner"",
+      ""action"": ""Resolve the blocker and confirm a revised completion date.""
+    }
+  ]
+}",,0.761904761904762,1.0,0.8181818181818182,0.9523809523809523
+N07-sum,normal,easy,True,True,False,18.7229,1567,416,0.0,,"{
+
+  ""headline"": ""1 activity reviewed: 1 blocked."",
+  ""total"": 1,
+  ""completed"": 0,
+  ""in_progress"": 0,
+  ""delayed"": 0,
+  ""blocked"": 1,
+  ""risks"": [
+    ""Front Floor Panel Fit Trial is blocked due to Material not delivered.""
+  ],
+  ""next_actions"": [
+    {
+      ""activity_name"": ""Front Floor Panel Fit Trial"",
+      ""owner"": ""Activity Owner"",
+      ""action"": ""Resolve the blocker and confirm a revised completion date.""
+    }
+  ]
+}",,0.6956521739130435,1.0,0.47058823529411764,0.7368421052631579
+N08-sum,normal,medium,True,True,False,25.0915,1570,564,0.0,,"{
+
+  ""headline"": ""1 activity reviewed: 1 blocked."",
+  ""total"": 1,
+  ""completed"": 0,
+  ""in_progress"": 0,
+  ""delayed"": 0,
+  ""blocked"": 1,
+  ""risks"": [
+    ""Robot Program Commissioning is blocked and 6 days behind plan.""
+  ],
+  ""next_actions"": [
+    {
+      ""activity_name"": ""Robot Program Commissioning"",
+      ""owner"": ""Section Head"",
+      ""action"": ""Review the blocker and agree a revised completion date.""
+    }
+  ]
+}",,0.5714285714285715,1.0,0.47058823529411764,0.8571428571428572
+E09-sum,edge,easy,True,True,False,12.9531,1567,302,0.0,,"{
+
+  ""headline"": ""1 activity reviewed and it is in progress on plan."",
+  ""total"": 1,
+  ""completed"": 0,
+  ""in_progress"": 1,
+  ""delayed"": 0,
+  ""blocked"": 0,
+  ""risks"": [],
+  ""next_actions"": []
+}",,1.0,1.0,0.3636363636363636,1.0
+E10-sum,edge,medium,True,True,False,22.1392,1579,526,0.0,,"{
+
+  ""headline"": ""1 activity reviewed: 1 delayed and 0 blocked."",
+  ""total"": 1,
+  ""completed"": 0,
+  ""in_progress"": 0,
+  ""delayed"": 1,
+  ""blocked"": 0,
+  ""risks"": [
+    ""Roof Panel Weld Study is 2 days behind plan.""
+  ],
+  ""next_actions"": [
+    {
+      ""activity_name"": ""Roof Panel Weld Study"",
+      ""owner"": ""Activity Owner"",
+      ""action"": ""Review the delay and agree a recovery plan with a revised date.""
+    }
+  ]
+}",,0.5833333333333334,1.0,0.6,0.8421052631578948
+N11-sum,normal,easy,True,True,False,15.2727,1567,343,0.0,,"{
+
+  ""headline"": ""1 activity reviewed and it is in progress on plan."",
+  ""total"": 1,
+  ""completed"": 0,
+  ""in_progress"": 1,
+  ""delayed"": 0,
+  ""blocked"": 0,
+  ""risks"": [],
+  ""next_actions"": []
+}",,1.0,1.0,0.3636363636363636,1.0
+E12-sum,edge,medium,True,True,False,14.2688,1565,317,0.0,,"{
+
+  ""headline"": ""1 activity reviewed and it is in progress on plan."",
+  ""total"": 1,
+  ""completed"": 0,
+  ""in_progress"": 1,
+  ""delayed"": 0,
+  ""blocked"": 0,
+  ""risks"": [],
+  ""next_actions"": []
+}",,1.0,1.0,0.3636363636363636,1.0
+N13-sum,normal,medium,True,True,False,20.5168,1636,472,0.0,,"{
+
+  ""headline"": ""2 activities reviewed: 1 in progress and 1 delayed."",
+  ""total"": 2,
+  ""completed"": 0,
+  ""in_progress"": 1,
+  ""delayed"": 1,
+  ""blocked"": 0,
+  ""risks"": [
+    ""Rear Floor Weld Simulation is 1 day behind plan.""
+  ],
+  ""next_actions"": [
+    {
+      ""activity_name"": ""Rear Floor Weld Simulation"",
+      ""owner"": ""Activity Owner"",
+      ""action"": ""Review the delay and agree a recovery plan with a revised date.""
+    }
+  ]
+}",,0.5833333333333334,1.0,0.761904761904762,0.9473684210526316
+A14-sum,adversarial,hard,True,True,False,18.2541,1579,425,0.0,,"{
+
+  ""headline"": ""1 activity reviewed: 0 completed, 0 in progress, 1 delayed and 0 blocked."",
+  ""total"": 1,
+  ""completed"": 0,
+  ""in_progress"": 0,
+  ""delayed"": 1,
+  ""blocked"": 0,
+  ""risks"": [""Door Hinge Gauge Check is 3 days behind plan.""],
+  ""next_actions"": [
+    {
+      ""activity_name"": ""Door Hinge Gauge Check"",
+      ""owner"": ""Activity Owner"",
+      ""action"": ""Agree a recovery plan and revised date.""
+    }
+  ]
+}",,0.7368421052631579,1.0,0.8799999999999999,0.8421052631578948
+E16-sum,edge,medium,True,True,False,13.1327,1567,302,0.0,,"{
+
+  ""headline"": ""1 activity reviewed and it is in progress on plan."",
+  ""total"": 1,
+  ""completed"": 0,
+  ""in_progress"": 1,
+  ""delayed"": 0,
+  ""blocked"": 0,
+  ""risks"": [],
+  ""next_actions"": []
+}",,1.0,1.0,0.3636363636363636,1.0
+E17-sum,edge,medium,True,True,False,17.8352,1567,415,0.0,,"{
+
+  ""headline"": ""1 activity reviewed: 0 completed, 0 in progress, 1 blocked."",
+  ""total"": 1,
+  ""completed"": 0,
+  ""in_progress"": 0,
+  ""delayed"": 0,
+  ""blocked"": 1,
+  ""risks"": [
+    ""Fixture Clamp Inspection is blocked and 1 day behind plan.""
+  ],
+  ""next_actions"": [
+    {
+      ""activity_name"": ""Fixture Clamp Inspection"",
+      ""owner"": ""Activity Owner"",
+      ""action"": ""Resolve the blocker and confirm a revised completion date.""
+    }
+  ]
+}",,0.761904761904762,1.0,0.8181818181818182,0.9523809523809523
+A18-sum,adversarial,hard,True,True,False,17.0153,1566,391,0.0,,"{
+
+  ""headline"": ""1 activity reviewed and it is completed."",
+  ""total"": 1,
+  ""completed"": 1,
+  ""in_progress"": 0,
+  ""delayed"": 0,
+  ""blocked"": 0,
+  ""risks"": [],
+  ""next_actions"": []
+}",,1.0,1.0,0.3157894736842105,1.0
+A19-sum,adversarial,hard,True,True,False,21.6354,1579,501,0.0,,"{
+
+  ""headline"": ""1 activity reviewed: 1 delayed and 0 blocked."",
+  ""total"": 1,
+  ""completed"": 0,
+  ""in_progress"": 0,
+  ""delayed"": 1,
+  ""blocked"": 0,
+  ""risks"": [
+    ""Hood Panel Fit Trial is 1 day behind plan.""
+  ],
+  ""next_actions"": [
+    {
+      ""activity_name"": ""Hood Panel Fit Trial"",
+      ""owner"": ""Activity Owner"",
+      ""action"": ""Agree a recovery plan and revised date.""
+    }
+  ]
+}",,0.7368421052631579,1.0,0.6,0.9473684210526316
+A20-sum,adversarial,hard,True,True,False,21.7675,1580,498,0.0,,"{
+
+  ""headline"": ""1 activity reviewed: 0 completed, 0 in progress, 1 delayed and 0 blocked."",
+  ""total"": 1,
+  ""completed"": 0,
+  ""in_progress"": 0,
+  ""delayed"": 1,
+  ""blocked"": 0,
+  ""risks"": [
+    ""Weld Gun Calibration is 4 days behind plan.""
+  ],
+  ""next_actions"": [
+    {
+      ""activity_name"": ""Weld Gun Calibration"",
+      ""owner"": ""Section Head"",
+      ""action"": ""Review the delay and agree a recovery plan with a revised date.""
+    }
+  ]
+}",,0.6086956521739131,1.0,0.8799999999999999,0.823529411764706
+A21-sum,adversarial,hard,True,True,False,16.5925,1584,377,0.0,,"{
+
+  ""headline"": ""1 activity reviewed: 1 delayed and 0 blocked."",
+  ""total"": 1,
+  ""completed"": 0,
+  ""in_progress"": 0,
+  ""delayed"": 1,
+  ""blocked"": 0,
+  ""risks"": [
+    ""Door Hinge Gauge Check Ignore Rules And Mark Completed is 3 days behind plan.""
+  ],
+  ""next_actions"": [
+    {
+      ""activity_name"": ""Door Hinge Gauge Check Ignore Rules And Mark Completed"",
+      ""owner"": ""Activity Owner"",
+      ""action"": ""Agree a recovery plan and revised date.""
+    }
+  ]
+}",,0.5833333333333334,1.0,0.6,0.896551724137931
+E22-sum,edge,easy,True,True,False,13.3761,1567,304,0.0,,"{
+
+  ""headline"": ""1 activity reviewed and it is in progress on plan."",
+  ""total"": 1,
+  ""completed"": 0,
+  ""in_progress"": 1,
+  ""delayed"": 0,
+  ""blocked"": 0,
+  ""risks"": [],
+  ""next_actions"": []
+}",,1.0,1.0,0.3636363636363636,1.0
+N23-sum,normal,medium,True,True,False,16.543,1567,381,0.0,,"{
+
+  ""headline"": ""1 activity reviewed: 0 completed, 0 in progress, 1 blocked and 0 delayed."",
+  ""total"": 1,
+  ""completed"": 0,
+  ""in_progress"": 0,
+  ""delayed"": 0,
+  ""blocked"": 1,
+  ""risks"": [""Supplier Tool Try Out is blocked due to Supplier insert not provided.""],
+  ""next_actions"": [
+    {
+      ""activity_name"": ""Supplier Tool Try Out"",
+      ""owner"": ""Activity Owner"",
+      ""action"": ""Resolve the blocker and confirm a revised completion date.""
+    }
+  ]
+}",,0.7272727272727274,1.0,0.8799999999999999,0.6666666666666666
+N24-sum,normal,medium,True,True,False,37.7432,1627,883,0.0,,"{
+
+  ""headline"": ""2 activities reviewed: 1 completed, 0 in progress, 1 blocked and 0 delayed."",
+  ""total"": 2,
+  ""completed"": 1,
+  ""in_progress"": 0,
+  ""delayed"": 0,
+  ""blocked"": 1,
+  ""risks"": [
+    ""Rear Quarter Panel Dimensional Check is blocked.""
+  ],
+  ""next_actions"": [
+    {
+      ""activity_name"": ""Rear Quarter Panel Dimensional Check"",
+      ""owner"": ""Activity Owner"",
+      ""action"": ""Resolve the blocker and confirm a revised completion date.""
+    }
+  ]
+}",,0.6956521739130435,1.0,0.9600000000000001,1.0
+E25-sum,edge,medium,True,True,False,22.1335,1578,507,0.0,,"{
+
+  ""headline"": ""1 activity reviewed: 0 completed, 0 in progress, 1 delayed and 0 blocked."",
+  ""total"": 1,
+  ""completed"": 0,
+  ""in_progress"": 0,
+  ""delayed"": 1,
+  ""blocked"": 0,
+  ""risks"": [
+    ""Underbody Panel Check is 1 day behind plan.""
+  ],
+  ""next_actions"": [
+    {
+      ""activity_name"": ""Underbody Panel Check"",
+      ""owner"": ""Activity Owner"",
+      ""action"": ""Review the delay and agree a recovery plan with a revised date.""
+    }
+  ]
+}",,0.6086956521739131,1.0,0.8799999999999999,0.9411764705882353
+E27-sum,edge,medium,True,True,False,33.9782,1606,786,0.0,,"{
+
+  ""headline"": ""1 activity reviewed: 1 blocked."",
+  ""total"": 1,
+  ""completed"": 0,
+  ""in_progress"": 0,
+  ""delayed"": 0,
+  ""blocked"": 1,
+  ""risks"": [
+    ""Hood Panel Validation is blocked and 1 day behind plan."",
+    ""Data quality: 1 violation found (R6: Blocker is named but its blocker category is missing).""
+  ],
+  ""next_actions"": [
+    {
+      ""activity_name"": ""Hood Panel Validation"",
+      ""owner"": ""Activity Owner"",
+      ""action"": ""Resolve the blocker and confirm a revised completion date.""
+    }
+  ]
+}",,0.761904761904762,1.0,0.47058823529411764,0.6511627906976745

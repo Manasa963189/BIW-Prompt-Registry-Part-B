@@ -1,0 +1,52 @@
+{
+  "model": "deepseek-r1:8b",
+  "prompt": "progress_classifier",
+  "prompt_version": "1.1.0",
+  "cases": 24,
+  "activities": 26,
+  "correct_activities": 25,
+  "incorrect_or_missing": 1,
+  "activity_level_status_accuracy": 0.9615384615384616,
+  "global_activity_level_macro_f1": 0.9688644688644689,
+  "delay_days_accuracy": 0.8846153846153846,
+  "escalation_owner_accuracy": 0.9230769230769231,
+  "expected_class_counts": {
+    "In Progress": 7,
+    "Completed": 3,
+    "Delayed": 10,
+    "Blocked": 6
+  },
+  "predicted_class_counts": {
+    "Delayed": 11,
+    "Completed": 3,
+    "Blocked": 6,
+    "In Progress": 6
+  },
+  "per_class_metrics": {
+    "Completed": {
+      "true_positive": 3,
+      "false_positive": 0,
+      "false_negative": 0,
+      "f1": 1.0
+    },
+    "In Progress": {
+      "true_positive": 6,
+      "false_positive": 0,
+      "false_negative": 1,
+      "f1": 0.9230769230769231
+    },
+    "Delayed": {
+      "true_positive": 10,
+      "false_positive": 1,
+      "false_negative": 0,
+      "f1": 0.9523809523809523
+    },
+    "Blocked": {
+      "true_positive": 6,
+      "false_positive": 0,
+      "false_negative": 0,
+      "f1": 1.0
+    }
+  },
+  "note": "Post-hoc global activity-level metrics; distinct from the evaluator's mean per-case metrics."
+}

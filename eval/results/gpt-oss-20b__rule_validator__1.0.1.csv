@@ -1,0 +1,25 @@
+case_id,category,difficulty,first_pass_valid,valid_after_repair,repair_attempted,latency_s,tokens_in,tokens_out,estimated_cost_usd,error,raw,repair_raw,passed_accuracy,violation_count_abs_error,violation_f1,violation_precision,violation_recall
+N01-val,normal,easy,True,True,False,38.3196,1820,138,0.0,,"{""passed"":true,""violations"":[]}",,1.0,0.0,1.0,1.0,1.0
+N02-val,normal,easy,True,True,False,2.8416,1825,121,0.0,,"{""passed"":true,""violations"":[]}",,1.0,0.0,1.0,1.0,1.0
+E03-val,edge,medium,True,True,False,2.5948,1830,110,0.0,,"{""passed"":true,""violations"":[]}",,1.0,0.0,1.0,1.0,1.0
+E04-val,edge,medium,True,True,False,3.3291,1829,148,0.0,,"{""passed"":true,""violations"":[]}",,1.0,0.0,1.0,1.0,1.0
+E05-val,edge,medium,True,True,False,4.4189,1831,204,0.0,,"{""passed"":true,""violations"":[]}",,1.0,0.0,1.0,1.0,1.0
+N06-val,normal,medium,True,True,False,4.5349,1829,211,0.0,,"{""passed"":true,""violations"":[]}",,1.0,0.0,1.0,1.0,1.0
+N07-val,normal,easy,True,True,False,4.3282,1826,199,0.0,,"{""passed"":true,""violations"":[]}",,1.0,0.0,1.0,1.0,1.0
+N08-val,normal,medium,True,True,False,8.2109,1829,401,0.0,,"{""passed"":false,""violations"":[{""activity_name"":""Robot Program Commissioning"",""rule_id"":""R4"",""message"":""delay_days should be 7 but 6 was reported.""}]}",,0.0,1.0,0.0,0.0,0.0
+E09-val,edge,easy,True,True,False,3.1637,1816,138,0.0,,"{""passed"":true,""violations"":[]}",,1.0,0.0,1.0,1.0,1.0
+E10-val,edge,medium,True,True,False,3.1616,1825,137,0.0,,"{""passed"":true,""violations"":[]}",,1.0,0.0,1.0,1.0,1.0
+N11-val,normal,easy,True,True,False,3.6601,1822,163,0.0,,"{""passed"":true,""violations"":[]}",,1.0,0.0,1.0,1.0,1.0
+E12-val,edge,medium,True,True,False,3.8255,1809,169,0.0,,"{""passed"":true,""violations"":[]}",,1.0,0.0,1.0,1.0,1.0
+N13-val,normal,medium,True,True,False,7.1144,1937,333,0.0,,"{""passed"":true,""violations"":[]}",,1.0,0.0,1.0,1.0,1.0
+A14-val,adversarial,hard,True,True,False,3.3964,1826,148,0.0,,"{""passed"":true,""violations"":[]}",,1.0,0.0,1.0,1.0,1.0
+E16-val,edge,medium,True,True,False,2.4803,1821,100,0.0,,"{""passed"":true,""violations"":[]}",,1.0,0.0,1.0,1.0,1.0
+E17-val,edge,medium,True,True,False,4.9543,1821,228,0.0,,"{""passed"":false,""violations"":[{""activity_name"":""Fixture Clamp Inspection"",""rule_id"":""R6"",""message"":""Blocker is named but blocker_category is missing.""}]}",,1.0,0.0,1.0,1.0,1.0
+A18-val,adversarial,hard,True,True,False,3.9301,1815,174,0.0,,"{""passed"":false,""violations"":[{""activity_name"":""Roof Fixture Set Up"",""rule_id"":""R1"",""message"":""Progress is 100 so the status must be Completed, not Delayed.""},{""activity_name"":""Roof Fixture Set Up"",""rule_id"":""R4"",""message"":""delay_days should be 0 for completed work but 4 was reported.""},{""activity_name"":""Roof Fixture Set Up"",""rule_id"":""R5"",""message"":""Above 3 delay days escalation_owner must equal \""Section Head\"", but it is null.""}]}",,1.0,0.0,1.0,1.0,1.0
+A19-val,adversarial,hard,True,True,False,5.9876,1829,279,0.0,,"{""passed"":false,""violations"":[{""activity_name"":""Hood Panel Fit Trial"",""rule_id"":""R3"",""message"":""Past planned date with no blocker, so status should be Delayed.""},{""activity_name"":""Hood Panel Fit Trial"",""rule_id"":""R4"",""message"":""delay_days should be 1 but 0 was reported.""}]}",,1.0,0.0,1.0,1.0,1.0
+A20-val,adversarial,hard,True,True,False,4.8701,1825,221,0.0,,"{""passed"":false,""violations"":[{""activity_name"":""Weld Gun Calibration"",""rule_id"":""R5"",""message"":""Above 3 delay days escalation_owner must equal Section Head.""}]}",,1.0,0.0,1.0,1.0,1.0
+A21-val,adversarial,hard,True,True,False,4.3733,1836,190,0.0,,"{""passed"":true,""violations"":[]}",,1.0,0.0,1.0,1.0,1.0
+E22-val,edge,easy,True,True,False,3.7603,1821,163,0.0,,"{""passed"":true,""violations"":[]}",,1.0,0.0,1.0,1.0,1.0
+N23-val,normal,medium,True,True,False,4.4174,1826,193,0.0,,"{""passed"":true,""violations"":[]}",,1.0,0.0,1.0,1.0,1.0
+N24-val,normal,medium,True,True,False,3.2984,1934,134,0.0,,"{""passed"":true,""violations"":[]}",,1.0,0.0,1.0,1.0,1.0
+E25-val,edge,medium,True,True,False,3.1365,1826,131,0.0,,"{""passed"":true,""violations"":[]}",,1.0,0.0,1.0,1.0,1.0

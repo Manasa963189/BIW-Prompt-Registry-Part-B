@@ -1,0 +1,9 @@
+pydantic>=2.5
+pyyaml
+jinja2
+openai>=1.30
+tiktoken
+numpy
+tokenizers>=0.21
+huggingface-hub>=0.30
+reportlab>=4.0

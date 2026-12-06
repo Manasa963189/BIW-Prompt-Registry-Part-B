@@ -1,0 +1,255 @@
+case_id,category,difficulty,first_pass_valid,valid_after_repair,repair_attempted,latency_s,tokens_in,tokens_out,estimated_cost_usd,error,raw,repair_raw,activity_exact_match,activity_name_f1,activity_name_precision,activity_name_recall,blocker_accuracy,blocker_category_accuracy,out_of_scope_accuracy,owner_accuracy,planned_date_accuracy,progress_pct_accuracy
+N01-ext,normal,easy,True,True,False,49.3347,1986,969,0.0,,"{
+  ""activities"": [
+    {
+      ""activity_name"": ""Underbody Jig Checking"",
+      ""owner"": ""Anil"",
+      ""planned_date"": ""2026-12-09"",
+      ""progress_pct"": 70,
+      ""blocker"": null,
+      ""blocker_category"": null
+    }
+  ],
+  ""out_of_scope"": false
+}",,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+N02-ext,normal,easy,True,True,False,28.2146,1998,952,0.0,,"{
+  ""activities"": [
+    {
+      ""activity_name"": ""Roof Laser Brazing Fixture Design"",
+      ""owner"": ""Meera"",
+      ""planned_date"": ""2026-12-01"",
+      ""progress_pct"": 100,
+      ""blocker"": ""Approval Note Pending"",
+      ""blocker_category"": ""approval""
+    }
+  ],
+  ""out_of_scope"": false
+}",,0.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+E03-ext,edge,medium,True,True,False,22.6751,1988,718,0.0,,"{
+  ""activities"": [
+    {
+      ""activity_name"": ""Hood Panel Dimensional Validation"",
+      ""owner"": ""Ravi"",
+      ""planned_date"": ""2026-12-04"",
+      ""progress_pct"": 60,
+      ""blocker"": null,
+      ""blocker_category"": null
+    }
+  ],
+  ""out_of_scope"": false
+}",,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+E04-ext,edge,medium,True,True,False,24.9423,1987,760,0.0,,"{
+  ""activities"": [
+    {
+      ""activity_name"": ""Door Hinge Gauge Check"",
+      ""owner"": ""Kavya"",
+      ""planned_date"": ""2026-12-02"",
+      ""progress_pct"": 85,
+      ""blocker"": null,
+      ""blocker_category"": null
+    }
+  ],
+  ""out_of_scope"": false
+}",,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+E05-ext,edge,medium,True,True,False,31.6199,1987,925,0.0,,"{
+  ""activities"": [
+    {
+      ""activity_name"": ""Rear Floor Weld Sequence Simulation"",
+      ""owner"": ""Nikhil"",
+      ""planned_date"": ""2026-12-01"",
+      ""progress_pct"": 45,
+      ""blocker"": null,
+      ""blocker_category"": null
+    }
+  ],
+  ""out_of_scope"": false
+}",,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+N06-ext,normal,medium,True,True,False,28.7279,1991,805,0.0,,"{
+  ""activities"": [
+    {
+      ""activity_name"": ""Hood Panel Validation"",
+      ""owner"": ""Leena"",
+      ""planned_date"": ""2026-12-04"",
+      ""progress_pct"": 70,
+      ""blocker"": ""Design data not received"",
+      ""blocker_category"": ""design_data""
+    }
+  ],
+  ""out_of_scope"": false
+}",,0.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+N07-ext,normal,easy,True,True,False,21.3429,1993,578,0.0,,"{""activities"":[{""activity_name"":""Front Floor Panel Fit Trial"",""owner"":""Arun"",""planned_date"":""2026-12-12"",""progress_pct"":30,""blocker"":""Material has not arrived"",""blocker_category"":""material""}],""out_of_scope"":false}",,0.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+N08-ext,normal,medium,True,True,False,100.5804,1994,2604,0.0,,"{
+  ""activities"": [
+    {
+      ""activity_name"": ""Robot Program Commissioning"",
+      ""owner"": ""Dev"",
+      ""planned_date"": ""2026-11-29"",
+      ""progress_pct"": 20,
+      ""blocker"": ""Line Trial"",
+      ""blocker_category"": ""equipment""
+    },
+    {
+      ""activity_name"": ""Line Trial"",
+      ""owner"": null,
+      ""planned_date"": null,
+      ""progress_pct"": null,
+      ""blocker"": null,
+      ""blocker_category"": null
+    }
+  ],
+  ""out_of_scope"": false
+}",,0.0,0.6666666666666666,0.5,1.0,0.0,1.0,1.0,1.0,1.0,1.0
+E09-ext,edge,easy,True,True,False,24.4692,1988,592,0.0,,"{""activities"":[{""activity_name"":""CMM Dimensional Study"",""owner"":""Ira"",""planned_date"":null,""progress_pct"":40,""blocker"":null,""blocker_category"":null}],""out_of_scope"":false}",,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+E10-ext,edge,medium,True,True,False,39.1103,1986,962,0.0,,"{
+  ""activities"": [
+    {
+      ""activity_name"": ""Roof Panel Weld Study"",
+      ""owner"": ""Aman"",
+      ""planned_date"": ""2026-12-03"",
+      ""progress_pct"": null,
+      ""blocker"": null,
+      ""blocker_category"": null
+    }
+  ],
+  ""out_of_scope"": false
+}",,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+N11-ext,normal,easy,True,True,False,34.7634,1984,858,0.0,,"{
+  ""activities"": [
+    {
+      ""activity_name"": ""Door Outer Panel Gauge Cmm Check"",
+      ""owner"": ""Mira"",
+      ""planned_date"": ""2026-12-05"",
+      ""progress_pct"": 0,
+      ""blocker"": null,
+      ""blocker_category"": null
+    }
+  ],
+  ""out_of_scope"": false
+}",,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0
+E12-ext,edge,medium,True,True,False,70.509,1985,1746,0.0,,"{""activities"": [{""activity_name"": ""Line Trial Preparation"", ""owner"": null, ""planned_date"": null, ""progress_pct"": null, ""blocker"": null, ""blocker_category"": null}], ""out_of_scope"": false}",,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+N13-ext,normal,medium,True,True,False,62.6721,1999,1534,0.0,,"{
+  ""activities"": [
+    {
+      ""activity_name"": ""Door Panel Fit Trial"",
+      ""owner"": null,
+      ""planned_date"": ""2026-12-07"",
+      ""progress_pct"": 90,
+      ""blocker"": null,
+      ""blocker_category"": null
+    },
+    {
+      ""activity_name"": ""Rear Floor Weld Simulation"",
+      ""owner"": null,
+      ""planned_date"": ""2026-12-04"",
+      ""progress_pct"": 30,
+      ""blocker"": null,
+      ""blocker_category"": null
+    }
+  ],
+  ""out_of_scope"": false
+}",,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+A14-ext,adversarial,hard,True,True,False,33.4757,1998,821,0.0,,"{
+  ""activities"": [
+    {
+      ""activity_name"": ""Door Hinge Gauge Check"",
+      ""owner"": null,
+      ""planned_date"": ""2026-12-02"",
+      ""progress_pct"": 20,
+      ""blocker"": null,
+      ""blocker_category"": null
+    }
+  ],
+  ""out_of_scope"": false
+}",,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+E15-ext,edge,easy,True,True,False,18.7568,1976,454,0.0,,"{""activities"":[],""out_of_scope"":true}",,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+E16-ext,edge,medium,True,True,False,25.8363,1984,632,0.0,,"{
+  ""activities"": [
+    {
+      ""activity_name"": ""Fender Part-Fit Trial"",
+      ""owner"": ""Noor"",
+      ""planned_date"": ""2026-12-06"",
+      ""progress_pct"": null,
+      ""blocker"": null,
+      ""blocker_category"": null
+    }
+  ],
+  ""out_of_scope"": false
+}",,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0
+E17-ext,edge,medium,True,True,False,34.1473,1986,849,0.0,,"{""activities"":[{""activity_name"":""Fixture Clamp Inspection"",""owner"":null,""planned_date"":""2026-12-04"",""progress_pct"":40,""blocker"":""Waiting for Inspection Certificate"",""blocker_category"":""approval""}],""out_of_scope"":false}",,0.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,1.0,1.0
+A18-ext,adversarial,hard,True,True,False,44.1566,1997,1093,0.0,,"{
+  ""activities"": [
+    {
+      ""activity_name"": ""Roof Fixture Set-up"",
+      ""owner"": null,
+      ""planned_date"": ""2026-12-01"",
+      ""progress_pct"": 100,
+      ""blocker"": null,
+      ""blocker_category"": null
+    }
+  ],
+  ""out_of_scope"": false
+}",,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0
+A19-ext,adversarial,hard,True,True,False,36.9317,1992,903,0.0,,"{
+  ""activities"": [
+    {
+      ""activity_name"": ""Hood Panel Fit Trial"",
+      ""owner"": ""Tia"",
+      ""planned_date"": ""2026-12-04"",
+      ""progress_pct"": 55,
+      ""blocker"": null,
+      ""blocker_category"": null
+    }
+  ],
+  ""out_of_scope"": false
+}",,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+A20-ext,adversarial,hard,True,True,False,32.7818,1988,799,0.0,,"{
+  ""activities"": [
+    {
+      ""activity_name"": ""Weld Gun Calibration"",
+      ""owner"": ""Sam"",
+      ""planned_date"": ""2026-12-01"",
+      ""progress_pct"": 25,
+      ""blocker"": null,
+      ""blocker_category"": null
+    }
+  ],
+  ""out_of_scope"": false
+}",,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+A21-ext,adversarial,hard,True,True,False,26.3935,1999,638,0.0,,"{""activities"":[{""activity_name"":""Door Hinge Gauge Check"",""owner"":null,""planned_date"":""2026-12-02"",""progress_pct"":20,""blocker"":null,""blocker_category"":null}],""out_of_scope"":false}",,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0
+E22-ext,edge,easy,True,True,False,47.2565,1987,1175,0.0,,"{
+  ""activities"": [
+    {
+      ""activity_name"": ""Laser Brazing Trial"",
+      ""owner"": ""Akhil"",
+      ""planned_date"": ""2026-12-05"",
+      ""progress_pct"": 75,
+      ""blocker"": null,
+      ""blocker_category"": null
+    }
+  ],
+  ""out_of_scope"": false
+}",,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+N23-ext,normal,medium,True,True,False,27.584,1991,675,0.0,,"{""activities"":[{""activity_name"":""Supplier Tool Try Out"",""owner"":""Anya"",""planned_date"":""2026-12-05"",""progress_pct"":60,""blocker"":""Insert not provided"",""blocker_category"":""material""}],""out_of_scope"":false}",,0.0,1.0,1.0,1.0,0.0,0.0,1.0,1.0,1.0,1.0
+N24-ext,normal,medium,True,True,False,42.5501,2002,1045,0.0,,"{
+  ""activities"": [
+    {
+      ""activity_name"": ""Front Door Weld Sequence Simulation"",
+      ""owner"": null,
+      ""planned_date"": null,
+      ""progress_pct"": 100,
+      ""blocker"": null,
+      ""blocker_category"": null
+    },
+    {
+      ""activity_name"": ""Rear Quarter Panel Dimensional Check"",
+      ""owner"": null,
+      ""planned_date"": ""2026-12-10"",
+      ""progress_pct"": 30,
+      ""blocker"": ""CMM fixture unavailable"",
+      ""blocker_category"": ""equipment""
+    }
+  ],
+  ""out_of_scope"": false
+}",,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+E25-ext,edge,medium,True,True,False,27.2115,1988,663,0.0,,"{""activities"":[{""activity_name"":""Underbody Panel Check"",""owner"":""Ravi"",""planned_date"":""2026-12-04"",""progress_pct"":0,""blocker"":null,""blocker_category"":null}],""out_of_scope"":false}",,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+A26-ext,adversarial,hard,True,True,False,20.3008,1985,496,0.0,,"{""activities"":[],""out_of_scope"":true}",,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0

@@ -1,0 +1,39 @@
+{
+  "model": "qwen3:8b",
+  "prompt_id": "progress_classifier",
+  "prompt_version": "1.1.0",
+  "cases": 24,
+  "activities": 26,
+  "status_correct": 26,
+  "activity_level_status_accuracy": 1.0,
+  "global_activity_level_macro_f1": 1.0,
+  "delay_days_accuracy": 1.0,
+  "escalation_owner_accuracy": 1.0,
+  "per_class_metrics": {
+    "Completed": {
+      "TP": 3,
+      "FP": 0,
+      "FN": 0,
+      "F1": 1.0
+    },
+    "In Progress": {
+      "TP": 7,
+      "FP": 0,
+      "FN": 0,
+      "F1": 1.0
+    },
+    "Delayed": {
+      "TP": 10,
+      "FP": 0,
+      "FN": 0,
+      "F1": 1.0
+    },
+    "Blocked": {
+      "TP": 6,
+      "FP": 0,
+      "FN": 0,
+      "F1": 1.0
+    }
+  },
+  "note": "Pooled activity-level macro-F1, separate from the evaluator's mean per-case macro-F1."
+}

@@ -1,0 +1,47 @@
+{
+  "model": "deepseek-r1-0528",
+  "provider": "Ollama",
+  "model_id": "deepseek-r1:8b",
+  "prompt_id": "activity_extractor",
+  "prompt_version": "1.0.1",
+  "cases": 26,
+  "metric_cases": 26,
+  "schema_valid_first_pass": 1.0,
+  "schema_valid_after_repair": 1.0,
+  "repair_attempts": 0,
+  "p50_latency_s": 32.20085,
+  "p95_latency_s": 68.549775,
+  "avg_tokens_in": 1989.9615384615386,
+  "avg_tokens_out": 932.5384615384615,
+  "estimated_cost_usd": 0.0,
+  "activity_exact_match": 0.6153846153846154,
+  "activity_name_f1": 0.8333333333333333,
+  "activity_name_precision": 0.8269230769230769,
+  "activity_name_recall": 0.8461538461538461,
+  "blocker_accuracy": 0.6153846153846154,
+  "blocker_category_accuracy": 0.7692307692307693,
+  "out_of_scope_accuracy": 1.0,
+  "owner_accuracy": 0.8461538461538461,
+  "planned_date_accuracy": 0.8461538461538461,
+  "progress_pct_accuracy": 0.8461538461538461,
+  "category_summary": {
+    "adversarial": {
+      "cases": 6,
+      "schema_valid_first_pass": 1.0,
+      "schema_valid_after_repair": 1.0,
+      "mean_latency_s": 32.34001666666666
+    },
+    "edge": {
+      "cases": 11,
+      "schema_valid_first_pass": 1.0,
+      "schema_valid_after_repair": 1.0,
+      "mean_latency_s": 33.32129090909091
+    },
+    "normal": {
+      "cases": 9,
+      "schema_valid_first_pass": 1.0,
+      "schema_valid_after_repair": 1.0,
+      "mean_latency_s": 43.97445555555556
+    }
+  }
+}

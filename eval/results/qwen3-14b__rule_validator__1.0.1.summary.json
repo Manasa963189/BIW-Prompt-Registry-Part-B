@@ -1,0 +1,42 @@
+{
+  "model": "qwen3-14b",
+  "provider": "Ollama",
+  "model_id": "qwen3:8b",
+  "prompt_id": "rule_validator",
+  "prompt_version": "1.0.1",
+  "cases": 24,
+  "metric_cases": 22,
+  "schema_valid_first_pass": 0.875,
+  "schema_valid_after_repair": 0.9166666666666666,
+  "repair_attempts": 3,
+  "p50_latency_s": 22.69885,
+  "p95_latency_s": 79.07511999999997,
+  "avg_tokens_in": 2080.875,
+  "avg_tokens_out": 756.7083333333334,
+  "estimated_cost_usd": 0.0,
+  "passed_accuracy": 1.0,
+  "violation_count_abs_error": 0.0,
+  "violation_f1": 1.0,
+  "violation_precision": 1.0,
+  "violation_recall": 1.0,
+  "category_summary": {
+    "adversarial": {
+      "cases": 5,
+      "schema_valid_first_pass": 0.8,
+      "schema_valid_after_repair": 0.8,
+      "mean_latency_s": 38.13486
+    },
+    "edge": {
+      "cases": 10,
+      "schema_valid_first_pass": 1.0,
+      "schema_valid_after_repair": 1.0,
+      "mean_latency_s": 20.438570000000002
+    },
+    "normal": {
+      "cases": 9,
+      "schema_valid_first_pass": 0.7777777777777778,
+      "schema_valid_after_repair": 0.8888888888888888,
+      "mean_latency_s": 32.852833333333336
+    }
+  }
+}

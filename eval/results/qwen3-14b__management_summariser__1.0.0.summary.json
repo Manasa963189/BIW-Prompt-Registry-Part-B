@@ -1,0 +1,41 @@
+{
+  "model": "qwen3-14b",
+  "provider": "Ollama",
+  "model_id": "qwen3:8b",
+  "prompt_id": "management_summariser",
+  "prompt_version": "1.0.0",
+  "cases": 25,
+  "metric_cases": 25,
+  "schema_valid_first_pass": 1.0,
+  "schema_valid_after_repair": 1.0,
+  "repair_attempts": 0,
+  "p50_latency_s": 17.8352,
+  "p95_latency_s": 32.20085999999998,
+  "avg_tokens_in": 1578.48,
+  "avg_tokens_out": 448.28,
+  "estimated_cost_usd": 0.0,
+  "action_rouge1_f1": 0.7718788354284923,
+  "count_accuracy": 1.0,
+  "headline_rouge1_f1": 0.6105372093334941,
+  "risk_rouge1_f1": 0.9081359136319028,
+  "category_summary": {
+    "adversarial": {
+      "cases": 5,
+      "schema_valid_first_pass": 1.0,
+      "schema_valid_after_repair": 1.0,
+      "mean_latency_s": 19.052960000000002
+    },
+    "edge": {
+      "cases": 11,
+      "schema_valid_first_pass": 1.0,
+      "schema_valid_after_repair": 1.0,
+      "mean_latency_s": 17.464281818181817
+    },
+    "normal": {
+      "cases": 9,
+      "schema_valid_first_pass": 1.0,
+      "schema_valid_after_repair": 1.0,
+      "mean_latency_s": 21.34588888888889
+    }
+  }
+}

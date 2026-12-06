@@ -1,0 +1,4 @@
+Model,Activities,Status accuracy,Global macro-F1,Delay accuracy,Escalation accuracy,First-pass schema validity,Repair attempts,Median latency (seconds),Estimated cost (USD)
+DeepSeek R1 8B,26,0.9615384615384616,0.9688644688644689,0.8846153846153846,0.9230769230769231,0.9166666666666666,2,33.7525,0.0
+Qwen3 8B,26,1.0,1.0,1.0,1.0,1.0,0,19.768900000000002,0.0
+gpt-oss 20B,26,1.0,1.0,1.0,1.0,1.0,0,4.09375,0.0

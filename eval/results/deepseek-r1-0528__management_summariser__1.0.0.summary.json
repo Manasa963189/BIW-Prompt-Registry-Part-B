@@ -1,0 +1,41 @@
+{
+  "model": "deepseek-r1-0528",
+  "provider": "Ollama",
+  "model_id": "deepseek-r1:8b",
+  "prompt_id": "management_summariser",
+  "prompt_version": "1.0.0",
+  "cases": 25,
+  "metric_cases": 25,
+  "schema_valid_first_pass": 0.96,
+  "schema_valid_after_repair": 1.0,
+  "repair_attempts": 1,
+  "p50_latency_s": 29.4771,
+  "p95_latency_s": 52.50487999999999,
+  "avg_tokens_in": 1637.52,
+  "avg_tokens_out": 878.92,
+  "estimated_cost_usd": 0.0,
+  "action_rouge1_f1": 0.7557326865844817,
+  "count_accuracy": 1.0,
+  "headline_rouge1_f1": 0.40022039054856395,
+  "risk_rouge1_f1": 0.8918194036844618,
+  "category_summary": {
+    "adversarial": {
+      "cases": 5,
+      "schema_valid_first_pass": 1.0,
+      "schema_valid_after_repair": 1.0,
+      "mean_latency_s": 27.94076
+    },
+    "edge": {
+      "cases": 11,
+      "schema_valid_first_pass": 0.9090909090909091,
+      "schema_valid_after_repair": 1.0,
+      "mean_latency_s": 44.744054545454546
+    },
+    "normal": {
+      "cases": 9,
+      "schema_valid_first_pass": 1.0,
+      "schema_valid_after_repair": 1.0,
+      "mean_latency_s": 29.101077777777775
+    }
+  }
+}

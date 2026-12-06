@@ -1,0 +1,77 @@
+{
+  "decision_type": "model_to_use_case_selection",
+  "use_case": "BIW Process Engineering activity monitoring and reporting",
+  "selections": [
+    {
+      "prompt_id": "activity_extractor",
+      "recommended_model": "gpt-oss:20b",
+      "registry_alias": "gpt-oss-20b",
+      "evidence": {
+        "cases": 26,
+        "metric_cases": 26,
+        "first_pass_schema_validity": 1.0,
+        "after_repair_schema_validity": 1.0,
+        "activity_exact_match": 0.7115384615,
+        "activity_name_f1": 0.8461538462,
+        "blocker_accuracy": 0.75,
+        "median_latency_seconds": 2.86095,
+        "repair_attempts": 0
+      },
+      "reason": "Complete schema-valid coverage, zero repairs, low latency and competitive extraction accuracy. Qwen's higher exact-match score was measured on only 25 valid cases."
+    },
+    {
+      "prompt_id": "progress_classifier",
+      "recommended_model": "gpt-oss:20b",
+      "registry_alias": "gpt-oss-20b",
+      "evidence": {
+        "cases": 24,
+        "activities": 26,
+        "activity_level_status_accuracy": 1.0,
+        "global_activity_level_macro_f1": 1.0,
+        "delay_days_accuracy": 1.0,
+        "escalation_owner_accuracy": 1.0,
+        "first_pass_schema_validity": 1.0,
+        "median_latency_seconds": 4.09375,
+        "repair_attempts": 0
+      },
+      "reason": "Perfect audited classification metrics, zero repairs and faster execution than Qwen."
+    },
+    {
+      "prompt_id": "rule_validator",
+      "recommended_model": "gpt-oss:20b",
+      "registry_alias": "gpt-oss-20b",
+      "evidence": {
+        "cases": 24,
+        "metric_cases": 24,
+        "first_pass_schema_validity": 1.0,
+        "after_repair_schema_validity": 1.0,
+        "violation_f1": 0.9583333333,
+        "median_latency_seconds": 3.8778,
+        "repair_attempts": 0
+      },
+      "reason": "All 24 cases produced schema-valid results without repair, with strong violation detection and low latency."
+    },
+    {
+      "prompt_id": "management_summariser",
+      "recommended_model": "qwen3:8b",
+      "registry_alias": "qwen3-14b",
+      "evidence": {
+        "cases": 25,
+        "metric_cases": 25,
+        "first_pass_schema_validity": 1.0,
+        "action_rouge1_f1": 0.7718788354,
+        "headline_rouge1_f1": 0.6105372093,
+        "risk_rouge1_f1": 0.9081359136,
+        "count_accuracy": 1.0,
+        "median_latency_seconds": 17.8352,
+        "repair_attempts": 0
+      },
+      "reason": "Best balanced text-quality results across action, headline and risk content, with perfect schema validity."
+    }
+  ],
+  "limitations": [
+    "Results are based on a synthetic 99-case Golden Set.",
+    "Qwen Activity Extractor task metrics cover 25 valid cases, while gpt-oss covers 26.",
+    "The selection should be revalidated on representative real-world data before production deployment."
+  ]
+}

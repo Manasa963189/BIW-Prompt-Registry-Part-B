@@ -1,0 +1,41 @@
+{
+  "model": "gpt-oss-20b",
+  "provider": "Ollama",
+  "model_id": "gpt-oss:20b",
+  "prompt_id": "management_summariser",
+  "prompt_version": "1.0.0",
+  "cases": 25,
+  "metric_cases": 25,
+  "schema_valid_first_pass": 1.0,
+  "schema_valid_after_repair": 1.0,
+  "repair_attempts": 0,
+  "p50_latency_s": 4.4979,
+  "p95_latency_s": 5.1308,
+  "avg_tokens_in": 1602.56,
+  "avg_tokens_out": 151.04,
+  "estimated_cost_usd": 0.0,
+  "action_rouge1_f1": 0.792031148578517,
+  "count_accuracy": 1.0,
+  "headline_rouge1_f1": 0.38850752316736964,
+  "risk_rouge1_f1": 0.9291843452444499,
+  "category_summary": {
+    "adversarial": {
+      "cases": 5,
+      "schema_valid_first_pass": 1.0,
+      "schema_valid_after_repair": 1.0,
+      "mean_latency_s": 4.21126
+    },
+    "edge": {
+      "cases": 11,
+      "schema_valid_first_pass": 1.0,
+      "schema_valid_after_repair": 1.0,
+      "mean_latency_s": 3.789445454545455
+    },
+    "normal": {
+      "cases": 9,
+      "schema_valid_first_pass": 1.0,
+      "schema_valid_after_repair": 1.0,
+      "mean_latency_s": 8.7479
+    }
+  }
+}

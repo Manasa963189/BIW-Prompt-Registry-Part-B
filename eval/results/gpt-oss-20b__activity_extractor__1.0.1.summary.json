@@ -1,0 +1,47 @@
+{
+  "model": "gpt-oss-20b",
+  "provider": "Ollama",
+  "model_id": "gpt-oss:20b",
+  "prompt_id": "activity_extractor",
+  "prompt_version": "1.0.1",
+  "cases": 26,
+  "metric_cases": 26,
+  "schema_valid_first_pass": 1.0,
+  "schema_valid_after_repair": 1.0,
+  "repair_attempts": 0,
+  "p50_latency_s": 2.86095,
+  "p95_latency_s": 4.112475,
+  "avg_tokens_in": 1999.4615384615386,
+  "avg_tokens_out": 108.46153846153847,
+  "estimated_cost_usd": 0.0,
+  "activity_exact_match": 0.7115384615384616,
+  "activity_name_f1": 0.8461538461538461,
+  "activity_name_precision": 0.8461538461538461,
+  "activity_name_recall": 0.8461538461538461,
+  "blocker_accuracy": 0.75,
+  "blocker_category_accuracy": 0.8076923076923077,
+  "out_of_scope_accuracy": 0.9615384615384616,
+  "owner_accuracy": 0.8461538461538461,
+  "planned_date_accuracy": 0.8461538461538461,
+  "progress_pct_accuracy": 0.8461538461538461,
+  "category_summary": {
+    "adversarial": {
+      "cases": 6,
+      "schema_valid_first_pass": 1.0,
+      "schema_valid_after_repair": 1.0,
+      "mean_latency_s": 2.770416666666667
+    },
+    "edge": {
+      "cases": 11,
+      "schema_valid_first_pass": 1.0,
+      "schema_valid_after_repair": 1.0,
+      "mean_latency_s": 2.607172727272727
+    },
+    "normal": {
+      "cases": 9,
+      "schema_valid_first_pass": 1.0,
+      "schema_valid_after_repair": 1.0,
+      "mean_latency_s": 8.039722222222224
+    }
+  }
+}
